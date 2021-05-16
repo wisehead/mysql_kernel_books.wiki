@@ -1,9 +1,9 @@
 # # * Welcome to the mysql_kernel_books wiki!
 
-Part1: MySQL Server
+# Part1: MySQL Server
 
-Pert2: Parser & Optimizer
+# Pert2: Parser & Optimizer
 
-Part3: Binlog
+# Part3: Binlog
 
-Part4: Innodb
+# Part4: Innodb
