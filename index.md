@@ -1,4 +1,4 @@
-# # * Welcome to the mysql_kernel_books wiki!
+Welcome to the mysql_kernel_books wiki!
 
 # Part1: MySQL Server
 
